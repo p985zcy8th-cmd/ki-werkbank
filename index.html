@@ -1,44 +1,253 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="no-js">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bewerbungsassistent für Claude | KI-Werkbank</title>
-<meta name="description" content="Dein Bewerbungsassistent für Claude: richtet sich per Interview ein, sucht passende Stellen, schreibt ehrliche Anschreiben und bewirbt sich mit oder ohne deine Prüfung.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bewerbungsassistent für Claude · KI-Werkbank</title>
+<meta name="claude:search" content="Verkaufsseite für ein Bewerbungs-Plugin: große Überschriften, Scroll-Animationen, Ablauf in drei Schritten, Funktionsübersicht, Beispiel-Anschreiben, Preis und häufige Fragen. Heller, ruhiger Stil wie eine Produkt-Landingpage.">
+<meta name="description" content="Der Bewerbungsassistent für Claude sucht passende Stellen, schreibt für jede ein eigenes Anschreiben und bewirbt sich mit dir. Für Ausbildung, duales Studium, Studium, Minijob und Nebenjob. 29 € einmalig.">
+<meta property="og:title" content="Bewerbungsassistent für Claude">
+<meta property="og:description" content="Stellen finden, ehrliche Anschreiben, Bewerbungsliste. Du entscheidest, was rausgeht.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d1d1f'/%3E%3Cpath d='M18 34l9 9 19-22' stroke='%23ff8a3d' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
-<body><div class="wrap">
-<div class="kopf">🛠️ KI-WERKBANK</div>
-<h1>Der Bewerbungsassistent, mit dem ich rund 100 Bewerbungen geschrieben habe.</h1>
-<p class="unter">Ein Plugin für Claude: Es sucht passende Stellen, schreibt für jede ein eigenes Anschreiben und bewirbt sich für dich. Du entscheidest, ob du jede Bewerbung vorher prüfst.</p>
-<a class="knopf" href="mailto:gngrarda@icloud.com?subject=Bewerbungsassistent">Bald erhältlich: Info per E-Mail</a>
-<p class="klein">Preis voraussichtlich 29 € (Einmalzahlung) · Verkauf startet in Kürze</p>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<h2>So funktioniert es</h2>
-<div class="karte"><b>1. Installieren:</b> Doppelklick auf die Installationsdatei, fertig in etwa 3 Minuten.</div>
-<div class="karte"><b>2. Einrichten:</b> Tippe <code>/bewerbung-einrichten</code>. Claude fragt dich nach Lebenslauf, Zeugnissen, Stärken, schweren Fächern, Wunschstellen, Entfernung und Gehalt, meist zum Anklicken.</div>
-<div class="karte"><b>3. Starten:</b> Mit <code>/bewerbung-start</code> sucht, schreibt und bewirbt er in Runden. Mit <code>/bewerbung-stopp</code> hält er an. <code>/bewerbung-status</code> zeigt dir alle Bewerbungen und Fristen.</div>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="KI-Werkbank, zum Seitenanfang"><span class="logo-mark" aria-hidden="true"></span>KI-Werkbank</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Hauptmenü">
+      <a href="#ablauf">So geht's</a>
+      <a href="#funktionen">Funktionen</a>
+      <a href="#beispiel">Beispiel</a>
+      <a href="#ehrlich">Ehrlich gesagt</a>
+      <a href="#fragen">Fragen</a>
+      <a class="nav-cta" href="#preis">29 € · Holen</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
 
-<h2>Was drin ist</h2>
-<ul>
-<li>Einrichtungs-Interview, das alles Wichtige über dich festhält</li>
-<li>Stellensuche über viele Quellen: Jobbörse der Arbeitsagentur, Indeed, StepStone, ausbildung.de, Karriereseiten und mehr</li>
-<li>Für Ausbildung, duales Studium, Studium, Minijob und Nebenjob</li>
-<li>Ein eigenes Anschreiben pro Stelle als PDF, nach dem Rezept „Firma + Stelle + echter Bezug“</li>
-<li>Bewerbungsliste mit Status, Fristen und Rückmeldungen</li>
-<li>12 Prompts: Stelle prüfen, Anschreiben gegenlesen, Vorstellungsgespräch üben, Einstellungstest, Nachfassen, Absagen beantworten</li>
-</ul>
+<main id="inhalt">
 
-<h2>Ehrlich gesagt</h2>
-<ul>
-<li><b>Du brauchst</b> einen Mac oder Windows-PC, die Claude-App mit einem <b>bezahlten Claude-Abo</b> (z. B. Pro) und Google Chrome. Ohne Abo funktioniert der Assistent nicht.</li>
-<li><b>Er erfindet nichts.</b> Alles im Anschreiben stammt aus deinen Angaben.</li>
-<li><b>Logins, Passwörter und Captchas</b> machst du selbst.</li>
-<li><b>Er läuft nur,</b> solange die Claude-App offen und dein Computer an ist.</li>
-<li><b>Keine Zusage garantiert.</b> Der Assistent nimmt dir Arbeit ab, die Entscheidung trifft der Arbeitgeber.</li>
-<li>Dies ist ein unabhängiges Produkt und kein offizielles Angebot von Anthropic.</li>
-</ul>
+<!-- HERO -->
+<section class="hero" id="top">
+  <p class="eyebrow reveal">Bewerbungsassistent für Claude</p>
+  <h1 class="reveal">Bewerben.<br><span class="grad">Ohne Stress.</span></h1>
+  <p class="lead reveal">Er sucht passende Stellen, schreibt für jede ein eigenes Anschreiben und führt deine Bewerbungsliste. Du entscheidest, was rausgeht.</p>
+  <div class="hero-cta reveal">
+    <a class="btn" href="#preis">Für 29 € holen</a>
+    <a class="link" href="#ablauf">So funktioniert's <span aria-hidden="true">›</span></a>
+  </div>
 
-<a class="knopf" href="mailto:gngrarda@icloud.com?subject=Bewerbungsassistent">Bald erhältlich: Info per E-Mail</a>
+  <div class="demo reveal" aria-label="Beispielablauf einer Bewerbungsrunde">
+    <div class="demo-bar" aria-hidden="true"><i></i><i></i><i></i><span>Bewerbungsassistent · Beispielablauf</span></div>
+    <div class="demo-body" id="demo" aria-live="off">
+      <p class="u">/bewerbung-start nur duales Studium</p>
+      <p class="a" data-step>Suche bei Arbeitsagentur, Indeed, StepStone, ausbildung.de und Karriereseiten …</p>
+      <p class="a" data-step>Passende Stellen gefunden. Ich nehme die 3 besten für diese Runde.</p>
+      <p class="a" data-step><b>1.</b> Duales Studium BWL Logistik · Beispiel Logistik GmbH · 8 km</p>
+      <p class="a" data-step>Anschreiben geschrieben: Firma + Stelle + dein echter Bezug (Praktikum im Lager).</p>
+      <p class="a ok" data-step>Fertig zum Prüfen. Soll ich abschicken? <span class="chip">Zeigen</span><span class="chip">Abschicken</span></p>
+    </div>
+  </div>
+</section>
 
-<footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
-</div></body></html>
+<!-- STATEMENT -->
+<section class="statement">
+  <p class="words" id="words">Rund 100 Bewerbungen. Jede mit eigenem Anschreiben. Ausbildung, duales Studium, Minijob. Geschrieben mit genau diesem Assistenten, für meine eigene Suche. Jetzt kannst du ihn nutzen.</p>
+  <p class="sig">Arda, Entwickler des Bewerbungsassistenten</p>
+</section>
+
+<!-- ABLAUF (Sticky Scroll) -->
+<section class="steps" id="ablauf">
+  <div class="steps-head">
+    <p class="eyebrow">So geht's</p>
+    <h2>Drei Schritte.<br>Dann läuft er.</h2>
+  </div>
+  <div class="steps-grid">
+    <div class="steps-text">
+      <article class="step" data-i="0">
+        <span class="num">01</span>
+        <h3>Installieren</h3>
+        <p>Auf dem Mac ein Doppelklick auf die Installationsdatei, in etwa drei Minuten fertig. Unter Windows erledigt Claude die Installation für dich, du klickst nur auf „Erlauben“.</p>
+      </article>
+      <article class="step" data-i="1">
+        <span class="num">02</span>
+        <h3>Einrichten</h3>
+        <p>Tippe <code>/bewerbung-einrichten</code>. Claude fragt nach Lebenslauf, Zeugnissen, Stärken, Wunschstellen, Entfernung und Lohn. Meist zum Anklicken, einmal rund zehn Minuten.</p>
+      </article>
+      <article class="step" data-i="2">
+        <span class="num">03</span>
+        <h3>Starten</h3>
+        <p>Mit <code>/bewerbung-start</code> sucht, schreibt und bewirbt er in Runden zu je drei Stellen. <code>/bewerbung-stopp</code> hält an, <code>/bewerbung-status</code> zeigt alle Fristen.</p>
+      </article>
+    </div>
+    <div class="steps-stage" aria-hidden="true">
+      <div class="screen">
+        <div class="pane" data-p="0">
+          <div class="file"><div class="file-icon"></div><span>Bewerbungsassistent installieren</span></div>
+          <div class="bar"><i></i></div>
+          <p class="pane-note">Installiert. Ordner „Bewerbungsassistent“ ist bereit.</p>
+        </div>
+        <div class="pane" data-p="1">
+          <p class="q">Was ist dir am wichtigsten?</p>
+          <div class="opts"><span>Ausbildung</span><span class="on">Duales Studium</span><span>Minijob</span><span>Studium</span></div>
+          <p class="q">Wie weit darf der Weg sein?</p>
+          <div class="opts"><span>10 km</span><span class="on">25 km</span><span>50 km</span></div>
+          <p class="q">Vor dem Absenden?</p>
+          <div class="opts"><span class="on">Erst zeigen</span><span>Selbst abschicken</span></div>
+        </div>
+        <div class="pane" data-p="2">
+          <table class="mini">
+            <tr><th>Stelle</th><th>Status</th></tr>
+            <tr><td>Duales Studium BWL</td><td><span class="st s1">zu prüfen</span></td></tr>
+            <tr><td>Ausbildung Industriekaufmann</td><td><span class="st s2">gesendet</span></td></tr>
+            <tr><td>Minijob Kasse</td><td><span class="st s3">Einladung</span></td></tr>
+          </table>
+          <p class="pane-note">Beispieldaten</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNKTIONEN (Bento) -->
+<section class="features" id="funktionen">
+  <p class="eyebrow reveal">Funktionen</p>
+  <h2 class="reveal">Alles, was eine Bewerbung braucht.</h2>
+  <div class="bento">
+    <div class="card big reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l10 10"/></svg>
+      <h3>Sucht dort, wo die Stellen sind.</h3>
+      <p>Jobbörse der Arbeitsagentur, Indeed, StepStone, ausbildung.de und Karriereseiten von Firmen. Gefiltert nach deiner Entfernung und deinen Wünschen.</p>
+    </div>
+    <div class="card reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="4"/><path d="M16 16h16M16 23h16M16 30h10"/></svg>
+      <h3>Ein Anschreiben pro Stelle.</h3>
+      <p>Nach dem Rezept „Firma + Stelle + echter Bezug“. Als fertiges PDF.</p>
+    </div>
+    <div class="card reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 6v10c0 9-6 16-14 20-8-4-14-11-14-20V12z"/><path d="M18 24l5 5 8-9"/></svg>
+      <h3>Nur deine echten Angaben.</h3>
+      <p>Er schreibt nur mit dem, was du ihm gibst. Fehlt etwas, fragt er dich, statt etwas zu erfinden.</p>
+    </div>
+    <div class="card reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12h32M8 24h32M8 36h32"/><circle cx="14" cy="12" r="3"/><circle cx="30" cy="24" r="3"/><circle cx="20" cy="36" r="3"/></svg>
+      <h3>Du entscheidest.</h3>
+      <p>Voreingestellt: erst zeigen, dann abschicken. Oder er schickt selbst ab.</p>
+    </div>
+    <div class="card reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="5"/><path d="M8 18h32M18 18v22"/></svg>
+      <h3>Bewerbungsliste.</h3>
+      <p>Status, Fristen und Rückmeldungen auf einen Blick.</p>
+    </div>
+    <div class="card wide reveal">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 10h28v20H22l-8 8v-8h-4z"/></svg>
+      <h3>12 Prompts für alles danach.</h3>
+      <p>Stelle prüfen, Anschreiben gegenlesen, Vorstellungsgespräch üben, Einstellungstest, Nachfassen, Absagen beantworten.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FÜR WEN -->
+<section class="marquee" aria-label="Geeignet für">
+  <div class="track">
+    <span>Ausbildung</span><span>Duales Studium</span><span>Studium</span><span>Minijob</span><span>Nebenjob</span>
+    <span aria-hidden="true">Ausbildung</span><span aria-hidden="true">Duales Studium</span><span aria-hidden="true">Studium</span><span aria-hidden="true">Minijob</span><span aria-hidden="true">Nebenjob</span>
+  </div>
+</section>
+
+<!-- BEISPIEL -->
+<section class="example" id="beispiel">
+  <div class="ex-text">
+    <p class="eyebrow reveal">Beispiel</p>
+    <h2 class="reveal">Kein Text von der Stange.</h2>
+    <p class="reveal">Kein „hiermit bewerbe ich mich“, keine leeren Floskeln. Der erste Satz zeigt, warum genau diese Firma. Danach Belege statt Behauptungen: Praktikum, Nebenjob, Verein.</p>
+    <ul class="ticks reveal">
+      <li>Eigener Einstieg für jede Firma</li>
+      <li>Stärken mit echtem Beispiel belegt</li>
+      <li>Kurz: eine Seite, drei Absätze</li>
+    </ul>
+    <p class="small reveal">Beispiel mit erfundener Testperson „Max Muster“ und erfundener Firma.</p>
+  </div>
+  <figure class="paper reveal" id="paper">
+    <img src="bilder/anschreiben-beispiel.png" width="794" height="1123" loading="lazy" alt="Beispiel-Anschreiben von Max Muster für ein duales Studium BWL Logistik bei der Beispiel Logistik GmbH. Einstieg über ein Lagerpraktikum, danach Belege: zwei Jahre Zeitungszusteller, Turnierplanung im Fußballverein, Kassierer am Schulkiosk.">
+  </figure>
+</section>
+
+<!-- EHRLICH -->
+<section class="honest" id="ehrlich">
+  <p class="eyebrow reveal">Ehrlich gesagt</p>
+  <h2 class="reveal">Was du wissen solltest, bevor du kaufst.</h2>
+  <div class="honest-grid">
+    <div class="h reveal"><h3>Du brauchst ein Claude-Abo.</h3><p>Die Claude-App ist kostenlos, der Bereich „Code“, den der Assistent braucht, aber nur mit einem bezahlten Abo, zum Beispiel Pro. Dazu einen Mac oder Windows-PC und Google Chrome.</p></div>
+    <div class="h reveal"><h3>Logins machst du selbst.</h3><p>Passwörter, Captchas und neue Konten bei Jobportalen erledigst immer du. Der Assistent sagt dir, wann.</p></div>
+    <div class="h reveal"><h3>Er läuft, solange dein Computer läuft.</h3><p>Die Claude-App muss offen und der Computer an sein. Über Nacht im Hintergrund: nur, wenn beides an bleibt.</p></div>
+    <div class="h reveal"><h3>Keine Zusage garantiert.</h3><p>Er nimmt dir Arbeit ab. Ob du eingeladen wirst, entscheidet der Arbeitgeber. Manche Portale erlauben keine automatischen Bewerbungen, dann bleib bei „erst zeigen“.</p></div>
+  </div>
+</section>
+
+<!-- PREIS -->
+<section class="price" id="preis">
+  <div class="price-card reveal">
+    <p class="eyebrow">Einmal zahlen. Behalten.</p>
+    <p class="amount"><span>29</span> €</p>
+    <p class="price-sub">Endpreis inkl. MwSt. Einmalzahlung, kein Abo. Kauf und Rechnung über Digistore24.</p>
+    <ul class="ticks">
+      <li>Bewerbungsassistent-Plugin für Claude</li>
+      <li>Anleitung für Mac und Windows</li>
+      <li>12 Prompts zum Selbst-Nutzen</li>
+      <li>Einrichtungs-Interview, Stellensuche, Anschreiben als PDF, Bewerbungsliste</li>
+    </ul>
+    <a class="btn btn-big" href="https://www.checkout-ds24.com/product/786824" rel="noopener">Jetzt für 29 € holen</a>
+    <p class="small">Du wechselst zur Kasse von Digistore24. Das Claude-Abo ist nicht enthalten.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="fragen">
+  <p class="eyebrow reveal">Fragen</p>
+  <h2 class="reveal">Häufige Fragen.</h2>
+  <div class="faq-list">
+    <details class="reveal"><summary>Brauche ich Programmierkenntnisse?</summary><p>Nein. Du installierst per Doppelklick (Mac) oder lässt Claude installieren (Windows). Danach tippst du nur drei Befehle wie <code>/bewerbung-start</code>.</p></details>
+    <details class="reveal"><summary>Welches Claude-Abo brauche ich?</summary><p>Ein bezahltes Abo mit Zugang zum Bereich „Code“ in der Claude-App, zum Beispiel Claude Pro. Mit dem kostenlosen Claude-Plan funktioniert der Assistent nicht.</p></details>
+    <details class="reveal"><summary>Schickt er Bewerbungen ohne mich ab?</summary><p>Nur, wenn du das in der Einrichtung so einstellst. Voreingestellt ist „erst zeigen, dann abschicken“: Du siehst jedes Anschreiben, bevor es rausgeht.</p></details>
+    <details class="reveal"><summary>Wo landen meine Daten?</summary><p>Deine Unterlagen und die Bewerbungsliste liegen in deinem Ordner „Bewerbungsassistent“ auf deinem Computer. Zum Schreiben verarbeitet Claude die Angaben, die es dafür braucht; dafür gelten die Bedingungen von Anthropic. Wir bekommen keine deiner Daten.</p></details>
+    <details class="reveal"><summary>Für welche Stellen funktioniert er?</summary><p>Ausbildung, duales Studium, Studium, Minijob und Nebenjob in Deutschland. Du kannst eine Runde eingrenzen, zum Beispiel <code>/bewerbung-start nur Banken</code>.</p></details>
+    <details class="reveal"><summary>Ist das ein Produkt von Anthropic?</summary><p>Nein. Der Bewerbungsassistent ist ein unabhängiges Produkt der KI-Werkbank und kein offizielles Angebot von Anthropic.</p></details>
+    <details class="reveal"><summary>Wie bekomme ich das Produkt nach dem Kauf?</summary><p>Digistore24 schickt dir nach der Zahlung den Download. Rechnung und Zahlung laufen über Digistore24.</p></details>
+  </div>
+</section>
+
+<!-- QUELLEN -->
+<section class="sources" id="quellen">
+  <h2>Quellen und Hinweise</h2>
+  <ol>
+    <li>Claude-App und Abos: <a href="https://claude.com/pricing" rel="noopener">claude.com/pricing</a>, Download: <a href="https://claude.ai/download" rel="noopener">claude.ai/download</a></li>
+    <li>Jobbörse der Bundesagentur für Arbeit: <a href="https://www.arbeitsagentur.de/jobsuche/" rel="noopener">arbeitsagentur.de/jobsuche</a></li>
+    <li>Weitere Stellenquellen: <a href="https://de.indeed.com" rel="noopener">Indeed</a>, <a href="https://www.stepstone.de" rel="noopener">StepStone</a>, <a href="https://www.ausbildung.de" rel="noopener">ausbildung.de</a></li>
+    <li>Verkauf und Zahlung: <a href="https://www.digistore24.com" rel="noopener">Digistore24 GmbH</a>, Hildesheim</li>
+    <li>„Rund 100 Bewerbungen“: eigene Bewerbungsliste des Entwicklers (über 100 Anschreiben, 2026).</li>
+    <li>Alle Abbildungen auf dieser Seite sind selbst erstellt. Das Beispiel-Anschreiben nutzt eine erfundene Testperson und Firma.</li>
+  </ol>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="logo"><span class="logo-mark" aria-hidden="true"></span>KI-Werkbank</p>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#quellen">Quellen</a><a href="mailto:gngrarda@icloud.com?subject=Bewerbungsassistent">Kontakt</a></nav>
+    <p class="small">Unabhängiges Produkt, kein offizielles Angebot von Anthropic. Claude ist eine Marke von Anthropic.</p>
+  </div>
+</footer>
+
+<a class="sticky-buy" href="#preis" id="stickyBuy">Für 29 € holen</a>
+<script src="app.js" defer></script>
+</body>
+</html>
